@@ -8,7 +8,11 @@ La versión compilada se encuentra en `index.html` y `assets/`. Para probarla, s
 
 ## Desarrollo
 
-`npm ci` y `npm run build` regeneran la página y los archivos de JavaScript y CSS en `assets/`.
+`npm ci` y `npm run build` regeneran la página y los archivos de JavaScript y CSS en `assets/`. La compilación también genera `public/` con los archivos listos para desplegar.
+
+## Vercel
+
+La configuración de `vercel.json` ejecuta `npm run build` y publica `public/`. No es necesario configurar manualmente el directorio de salida.
 
 ## Imágenes y datos
 

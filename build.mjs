@@ -44,4 +44,9 @@ const html=`<!doctype html>
 </html>`;
 await fs.writeFile('index.html',html);
 await fs.unlink('.prerender.mjs');
-console.log('Página estática generada: index.html + assets/site.css + assets/site.js');
+// Publish only compiled files, keeping development sources outside the deployment.
+await fs.rm('public', { recursive: true, force: true });
+await fs.mkdir('public', { recursive: true });
+await fs.copyFile('index.html', 'public/index.html');
+await fs.cp('assets', 'public/assets', { recursive: true });
+console.log('Página estática generada: index.html + assets/ (despliegue en public/)');
