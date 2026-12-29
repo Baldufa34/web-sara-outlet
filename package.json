@@ -1,0 +1,17 @@
+{
+  "name": "web-sara-outlet",
+  "version": "1.0.0",
+  "description": "Web estática de La Sara Outlet Boutique",
+  "scripts": {
+    "build": "esbuild src/prerender.tsx --bundle --platform=node --format=esm --packages=external --loader:.css=empty --outfile=.prerender.mjs && node build.mjs"
+  },
+  "keywords": [],
+  "type": "module",
+  "dependencies": {
+    "esbuild": "0.28.2",
+    "lucide-react": "0.468.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "private": true
+}

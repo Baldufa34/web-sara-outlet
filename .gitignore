@@ -1,0 +1,3 @@
+node_modules/
+.prerender.mjs
+.DS_Store

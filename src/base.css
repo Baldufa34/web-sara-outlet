@@ -1,0 +1,4 @@
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 0; background: #fffdf9; }
+#root { width: 100%; min-width: 0; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
