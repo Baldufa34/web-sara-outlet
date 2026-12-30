@@ -49,3 +49,18 @@
 }
 @media(max-width:355px){.ls-hero h1{font-size:43px}.ls-hero-copy{padding-inline:6%}.ls-promise div{font-size:8px}.ls-button{padding-inline:15px}.ls-map-link span{font-size:10px}.ls-footer-inner{grid-template-columns:1fr}.ls-footer-inner>div{grid-column:auto!important}}
 @media(prefers-reduced-motion:reduce){.la-sara *,.la-sara *::before,.la-sara *::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* Storefront photograph: preserve the entire landscape composition on all screens. */
+@media(min-width:901px){
+  .ls-hero{grid-template-columns:43% 57%;min-height:0;align-items:center}
+  .ls-hero-copy{padding-block:clamp(58px,6.8vw,108px)}
+  .la-sara .ls-hero-visual{margin:clamp(24px,3vw,48px) clamp(24px,3vw,48px) clamp(24px,3vw,48px) 0;min-height:0;aspect-ratio:3/2;box-shadow:0 12px 40px #38221914}
+}
+@media(max-width:900px){
+  .ls-hero{display:flex;flex-direction:column;min-height:0}
+  .ls-hero-copy{padding-bottom:36px}
+  .la-sara .ls-hero-visual{width:100%;margin:0;min-height:0;aspect-ratio:3/2}
+}
+.ls-hero-image{object-fit:contain;object-position:center;background:var(--cream)}
+.ls-hero-visual:hover .ls-hero-image{transform:none}
+

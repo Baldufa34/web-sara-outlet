@@ -18,7 +18,9 @@ La configuración de `vercel.json` ejecuta `npm run build` y publica `public/`. 
 
 - Logotipo original: [web de La Sara Outlet](https://lasaraoutletboutique.wordpress.com/).
 - Fotografía del bañador y monedero: [Ayuntamiento de Sant Pol de Mar](https://www.santpol.cat/document.php?id=53800).
-- Las dos fotografías editoriales son imágenes de inspiración generadas por IA, no fotografías de los productos ni del establecimiento.
+- Portada: fotografía de la fachada real aportada por el usuario, con retoque mediante IA de luz, contraste y perspectiva.
+- La imagen editorial de prendas es una imagen de inspiración generada por IA, no una fotografía de los productos ni del establecimiento.
 - Información de contacto contrastada con la web original y el directorio municipal. El horario puede variar.
 
 La web no modifica ni sustituye automáticamente la página actual del negocio.
+

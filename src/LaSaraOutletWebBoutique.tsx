@@ -9,14 +9,14 @@ const telephone = 'tel:+34930425785';
 const email = 'mailto:lasaraoutlet@gmail.com';
 const map = 'https://www.google.com/maps/search/?api=1&query=La+Sara+Outlet+Carrer+Nou+9+Sant+Pol+de+Mar&query_place_id=ChIJI1QnNQ45uxIRCCvH7t6IECM';
 const logo = './assets/logo.jpg';
-const pictures = { hero: './assets/editorial-hero.webp', rack: './assets/editorial-rack.webp', craft: './assets/sara-artesania.webp' };
+const pictures = { hero: './assets/facana-la-sara.webp', rack: './assets/editorial-rack.webp', craft: './assets/sara-artesania.webp' };
 const copy = {
  ca: {
   title:"La Sara Outlet · Moda femenina i complements a Sant Pol de Mar",
   description:"Descobreix La Sara Outlet, boutique de moda femenina, primeres marques i complements artesanals al carrer Nou de Sant Pol de Mar.",
   nav:['La col·lecció','Marques','La boutique','Visita’ns'], contact:'Vine a veure’ns', menu:'Obrir el menú', close:'Tancar el menú', skip:'Salta al contingut',
   heroKicker:'Moda femenina · Sant Pol de Mar', heroFirst:'Estil propi.',heroSecond:'Preus outlet.',heroBody:'Primeres marques, peces especials i complements amb personalitat. Descobreix una manera de vestir que parla de tu, al cor de Sant Pol de Mar.',
-  discover:'Descobreix la selecció', visit:'Visita la boutique', editorial:'Imatge editorial d’inspiració (IA)', heroLocation:'Carrer Nou, 9 · Sant Pol de Mar',
+  discover:'Descobreix la selecció', visit:'Visita la boutique', editorial:'Imatge editorial d’inspiració (IA)', heroPhoto:'Façana de La Sara Outlet al carrer Nou de Sant Pol de Mar', heroPhotoCaption:'La nostra boutique · fotografia retocada', heroLocation:'Carrer Nou, 9 · Sant Pol de Mar',
   promise:['Primeres marques','Moda i complements','Comerç de proximitat'],
   selectionKicker:'La nostra selecció',selectionTitle:'El gust de trobar',selectionItalic:'aquella peça.',selectionText:'De les peces de cada dia a les més especials, una selecció per vestir-te a la teva manera.',
   cats:[['Roba','Camises, jerseis, pantalons, faldilles, abrics i gavardines. Troba peces que puguis combinar i fer teves.'],['Complements','Bosses, moneders, joies, bijuteria, guants i mitjons per donar el teu toc personal.'],['Calçat','Sabates per completar el teu estil, des de les combinacions quotidianes fins a les ocasions especials.']],
@@ -32,7 +32,7 @@ const copy = {
   description:"Descubre La Sara Outlet, boutique de moda femenina, primeras marcas y complementos artesanales en Carrer Nou, Sant Pol de Mar.",
   nav:['La colección','Marcas','La boutique','Visítanos'],contact:'Ven a vernos',menu:'Abrir el menú',close:'Cerrar el menú',skip:'Saltar al contenido',
   heroKicker:'Moda femenina · Sant Pol de Mar',heroFirst:'Estilo propio.',heroSecond:'Precios outlet.',heroBody:'Primeras marcas, prendas especiales y complementos con personalidad. Descubre una manera de vestir que habla de ti, en el corazón de Sant Pol de Mar.',
-  discover:'Descubre la selección',visit:'Visita la boutique',editorial:'Imagen editorial de inspiración (IA)',heroLocation:'Carrer Nou, 9 · Sant Pol de Mar',
+  discover:'Descubre la selección',visit:'Visita la boutique',editorial:'Imagen editorial de inspiración (IA)', heroPhoto:'Fachada de La Sara Outlet en Carrer Nou, Sant Pol de Mar', heroPhotoCaption:'Nuestra boutique · fotografía retocada',heroLocation:'Carrer Nou, 9 · Sant Pol de Mar',
   promise:['Primeras marcas','Moda y complementos','Comercio de proximidad'],
   selectionKicker:'Nuestra selección',selectionTitle:'El placer de encontrar',selectionItalic:'esa prenda.',selectionText:'De las prendas de cada día a las más especiales, una selección para vestir a tu manera.',
   cats:[['Ropa','Camisas, jerséis, pantalones, faldas, abrigos y gabardinas. Encuentra prendas que puedas combinar y hacer tuyas.'],['Complementos','Bolsos, monederos, joyas, bisutería, guantes y calcetines para dar tu toque personal.'],['Calzado','Zapatos para completar tu estilo, desde las combinaciones cotidianas hasta ocasiones especiales.']],
@@ -48,7 +48,7 @@ const copy = {
   description:"Discover La Sara Outlet, a women's fashion boutique with leading brands and artisan accessories on Carrer Nou in Sant Pol de Mar.",
   nav:['The collection','Brands','The boutique','Visit us'],contact:'Come visit us',menu:'Open menu',close:'Close menu',skip:'Skip to content',
   heroKicker:'Women’s fashion · Sant Pol de Mar',heroFirst:'Your own style.',heroSecond:'Outlet prices.',heroBody:'Leading brands, special pieces and accessories with personality. Find a way to dress that feels like you, in the heart of Sant Pol de Mar.',
-  discover:'Explore the selection',visit:'Visit the boutique',editorial:'AI-generated editorial inspiration',heroLocation:'Carrer Nou, 9 · Sant Pol de Mar',
+  discover:'Explore the selection',visit:'Visit the boutique',editorial:'AI-generated editorial inspiration', heroPhoto:'La Sara Outlet storefront on Carrer Nou in Sant Pol de Mar', heroPhotoCaption:'Our boutique · retouched photograph',heroLocation:'Carrer Nou, 9 · Sant Pol de Mar',
   promise:['Leading brands','Fashion and accessories','Local independent shop'],
   selectionKicker:'Our selection',selectionTitle:'The joy of finding',selectionItalic:'that perfect piece.',selectionText:'From everyday essentials to special pieces, a selection to make your own.',
   cats:[['Clothing','Shirts, knitwear, trousers, skirts, coats and trench coats. Find pieces to mix, match and make your own.'],['Accessories','Bags, purses, jewellery, fashion jewellery, gloves and socks to add your personal touch.'],['Footwear','Shoes to complete your style, from everyday outfits to special occasions.']],
@@ -111,8 +111,8 @@ export const LaSaraOutletWebBoutique = () => {
      <a className="ls-hero-location" href="#visita"><MapPin size={17}/>{t.heroLocation}</a>
     </div>
     <figure className="ls-hero-visual">
-     <img className="ls-hero-image" src={pictures.hero} alt={t.editorial} fetchPriority="high"/>
-     <figcaption>{t.editorial}</figcaption>
+     <img className="ls-hero-image" src={pictures.hero} alt={t.heroPhoto} width={1536} height={1024} fetchPriority="high"/>
+     <figcaption>{t.heroPhotoCaption}</figcaption>
     </figure>
    </section>
    <div className="ls-promise" aria-label={t.selectionKicker}>{t.promise.map(p=><div key={p}><span className="ls-star" aria-hidden="true">✦</span>{p}</div>)}</div>
@@ -168,3 +168,4 @@ export const LaSaraOutletWebBoutique = () => {
   <a href={telephone} className="ls-floating-call" aria-label={t.call}><Phone size={19}/><span>{t.call}</span></a>
  </div>;
 };
+

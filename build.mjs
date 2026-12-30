@@ -29,7 +29,7 @@ const html=`<!doctype html>
   <meta property="og:type" content="website">
   <meta property="og:title" content="La Sara Outlet · Moda femenina i complements a Sant Pol de Mar">
   <meta property="og:description" content="Descobreix moda de primeres marques, peces especials i complements artesanals.">
-  <meta property="og:image" content="./assets/editorial-hero.webp">
+  <meta property="og:image" content="./assets/facana-la-sara.webp">
   <title>La Sara Outlet · Moda femenina i complements a Sant Pol de Mar</title>
   <link rel="icon" type="image/jpeg" href="./assets/logo.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -50,3 +50,4 @@ await fs.mkdir('public', { recursive: true });
 await fs.copyFile('index.html', 'public/index.html');
 await fs.cp('assets', 'public/assets', { recursive: true });
 console.log('Página estática generada: index.html + assets/ (despliegue en public/)');
+
